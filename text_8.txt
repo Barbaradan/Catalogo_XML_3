@@ -1,0 +1,1 @@
+NOME = "nome8", SOBRENOME = "sobrenome8", IDADE = 32
